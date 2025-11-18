@@ -10,8 +10,8 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       type: 'postgres',
       host: 'localhost',
       port: 5432,
-      username: 'nest',
-      password: 'nest',
+      username: 'postgres',
+      password: 'postgres',
       database: 'nestdb',
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
       synchronize: true, // Achtung: nur für Dev, erzeugt Tabellen automatisch
